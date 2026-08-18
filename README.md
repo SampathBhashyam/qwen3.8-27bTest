@@ -33,6 +33,32 @@ Open the printed local URL (default `http://localhost:5173`), set your Ollama UR
 
 Production build: `npm run build`, then `npm run preview` to serve it locally. See [`LocalDebug.md`](LocalDebug.md) for full build/run steps, troubleshooting, and notes.
 
+## Results
+
+Everything worked pretty well — **except** for when things got wiped out and rewritten (the truncation incident, noted in [`prompts.md`](prompts.md)). Most of the coding was **zero-shot**, and qwen3.8:27b is pretty impressive.
+
+## Environment
+
+### LLM serving machine (Ollama, local desktop)
+
+| Component      | Spec                                            |
+| -------------- | ----------------------------------------------- |
+| CPU            | AMD Ryzen 9 9900X                                |
+| Motherboard    | MSI Pro B650-P WiFi                              |
+| Memory         | 64 GB DDR5 (6000 MT/s)                           |
+| GPU (×2)       | MSI RTX 5060 Ti 16GB                             |
+
+- **Model:** `qwen3.8:27B` (Q4_K_M)
+- **Context:** 128k
+- **Serving:** Ollama with **pipeline parallelism** across both GPUs
+
+### Coding machine
+
+| Component        | Spec                                            |
+| ---------------- | ----------------------------------------------- |
+| Laptop           | MacBook Pro (M4 Pro)                            |
+| Agent harness    | [Pi](https://pi.dev) — driving the `qwen3.8:27b` instance running on the desktop |
+
 ## Repo guide
 
 | File             | What it is                                                    |
