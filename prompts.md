@@ -105,4 +105,15 @@ Format: prompt number, date, the prompt verbatim, and a short note on the outcom
 **Prompt:**
 > It's good
 
-**Outcome:** Task 5 (clear chat) confirmed working. Started Task 6 (polish & final pass): "select a model" hint when none available, code cleanup, spec/docs re-check.
+**Outcome:** Task 5 (clear chat) confirmed working. Completed Task 6 (polish & final pass): "select a model" hint when none available, per-message model labels on assistant bubbles, stale switch errors cleared on success, dropped the unused dark daisyUI theme, spec/docs re-checked.
+
+> Note (transparency): during the Task 6 doc pass, a faulty one-liner truncated `TASKS.md` and `SPEC.md` to zero bytes; both were fully reconstructed from their known state and re-verified, and the whole tree was committed to git to protect the work.
+
+## 12
+
+**Date:** 2025-08-17
+
+**Prompt:**
+> It all looks good, just commit everything
+
+**Outcome:** Final user sign-off complete — all six tasks verified. Committed the full tree to git.

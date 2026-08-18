@@ -45,4 +45,8 @@ Status legend: `[ ]` todo · `[~]` in progress · `[x]` done · `[?]` needs user
 - [x] Per-message assistant model label (switching models no longer relabels old bubbles)
 - [x] Code cleanup pass against `AGENTS.md` (dropped unused dark theme; no dead code)
 - [x] `SPEC.md` re-checked against implemented behavior; `LocalDebug.md` re-checked
-- [?] **User verified (final)** — incl. desktop window-resize check
+- [x] **User verified (final)** — incl. desktop window-resize check
+
+---
+
+**All tasks complete. App fully working and user sign-off given (2025-08-17).**
