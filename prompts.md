@@ -117,3 +117,14 @@ Format: prompt number, date, the prompt verbatim, and a short note on the outcom
 > It all looks good, just commit everything
 
 **Outcome:** Final user sign-off complete — all six tasks verified. Committed the full tree to git.
+
+## 13
+
+**Date:** 2025-08-17
+
+**Prompt:**
+> Last few things.
+> Create a gitignore file with appropriate contents and commit.
+> Create a Git readme file and commit.
+
+**Outcome:** Finalized `.gitignore` (kept existing entries, added env/logs/OS files) and committed; created a public-facing `README.md` for the GitHub experiment and committed.
