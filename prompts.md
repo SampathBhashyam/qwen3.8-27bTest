@@ -128,3 +128,14 @@ Format: prompt number, date, the prompt verbatim, and a short note on the outcom
 > Create a Git readme file and commit.
 
 **Outcome:** Finalized `.gitignore` (kept existing entries, added env/logs/OS files) and committed; created a public-facing `README.md` for the GitHub experiment and committed.
+
+## 14
+
+**Date:** 2025-08-17
+
+**Prompt:**
+> use gh, add remote and push. git remote add origin https://github.com/SampathBhashyam/qwen3.8-27bTest.git
+> git branch -M main
+> git push -u origin main
+
+**Outcome:** Added the GitHub remote, renamed the branch to `main`, and pushed. Committed the prompt-log entry alongside the push.
